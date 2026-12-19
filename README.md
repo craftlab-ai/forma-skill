@@ -1,6 +1,6 @@
 # Forma Skill
 
-**A forma skill for AI coding agents: eight tested recipes that build watertight 3D parts with [Forma](https://github.com/wrong-nebula/forma) in one `npx` command. Works with Claude Code, Codex, Cursor and any agent that reads `SKILL.md`.**
+**A forma skill for AI coding agents: nine tested recipes that build watertight 3D parts with [Forma](https://github.com/wrong-nebula/forma) in one `npx` command. Works with Claude Code, Codex, Cursor and any agent that reads `SKILL.md`.**
 
 Unofficial. Not affiliated with the Forma project.
 
@@ -10,8 +10,8 @@ Keywords: forma skill, Forma-Pipe, forma 3d, forma MCP, forma CLI, forma-3d npm,
 
 | Metric | Value |
 |---|---|
-| Recipes | 8 (vase, flange, enclosure, gear, hex nut, bolt, pipe tee, house) |
-| Strict build (`WT=ok NM=0`) | 8 / 8 |
+| Recipes | 9 (vase, flange, enclosure, gear, hex nut, bolt, pipe tee, house, hinge) |
+| Strict build (`WT=ok NM=0`) | 9 / 9 |
 | Install | none, `npx -y forma-3d` |
 | Tested with | `forma-3d` from npm, 2026-12-06 |
 
@@ -31,7 +31,7 @@ Keywords: forma skill, Forma-Pipe, forma 3d, forma MCP, forma CLI, forma-3d npm,
 
 ## What the skill gives an agent
 
-- A working Forma-Pipe script for common parts (plate with holes, vase, enclosure, gear, hex nut, bolt, pipe tee, house) to copy and adjust.
+- A working Forma-Pipe script for common parts (plate with holes, vase, enclosure, gear, hex nut, bolt, pipe tee, house, hinge) to copy and adjust.
 - The commands to run it with `npx`, the `--strict` check and the `--scene` rule for multi-part files.
 - A pitfalls table: errors that cost a turn and how to avoid them.
 - A map from shape to Forma op (revolve, shell, bevel, cut, loft, thread, gear, pipe).
@@ -45,6 +45,10 @@ Keywords: forma skill, Forma-Pipe, forma 3d, forma MCP, forma CLI, forma-3d npm,
 | Hex nut | Bolt | Pipe tee | House |
 |---|---|---|---|
 | ![](assets/hexnut.png) | ![](assets/bolt.png) | ![](assets/pipe_tee.png) | ![](assets/house.png) |
+
+| Hinge |
+|---|
+| ![](assets/hinge.png) |
 
 ---
 
