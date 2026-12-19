@@ -1,0 +1,7 @@
+units("mm")
+# Shelf 500 x 200 x 18 on two 20 mm legs, 80 mm tall overall.
+# Cable cutout: a 100 x 30 mm notch with rounded corners in the back edge.
+stand = box(500, 200, 18, z0=62)
+  | bevel(vertical, 6, segs=3)
+  | add(box(20, 200, 62, z0=0), at=[(-230, 0, 0), (230, 0, 0)])
+  | cut(box(100, 60, 40) | bevel(vertical, 12, segs=4), at=(0, 100, 71))
