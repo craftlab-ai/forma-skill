@@ -10,3 +10,4 @@
 | Screw thread | `thread`, `add` | [bolt](../examples/bolt.forma) |
 | Tubes joined | `pipe`, `rot`, `add` | [pipe tee](../examples/pipe_tee.forma) |
 | Tapered roof | `loft` | [house](../examples/house.forma) |
+| Shelf on legs with a notch | `box`, `add(at=[...])`, `cut` a beveled box | [monitor stand](../examples/monitor_stand.forma) |
