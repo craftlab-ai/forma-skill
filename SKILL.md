@@ -1,6 +1,6 @@
 ---
 name: forma-skill
-description: Model 3D parts with Forma (wrong-nebula/forma) using tested recipes. Use when an agent must make a vase, flange, enclosure, gear, hex nut, bolt, pipe tee or a simple house as watertight 3D and export .glb, .stl, .3mf or a PNG preview. Covers Forma-Pipe patterns, pitfalls and a verify loop.
+description: Model 3D parts with Forma (wrong-nebula/forma) using tested recipes. Use when an agent must make a vase, flange, enclosure, gear, hex nut, bolt, pipe tee, hinge or a simple house as watertight 3D and export .glb, .stl, .3mf or a PNG preview. Covers Forma-Pipe patterns, pitfalls and a verify loop.
 license: MIT
 compatibility: Requires Node.js 18+ and network access (npx fetches forma-3d from npm on first run).
 metadata:
@@ -43,6 +43,7 @@ Open the file in `examples/` and adapt the numbers.
 | Bolt | examples/bolt.forma | cyl, thread, add |
 | Pipe tee | examples/pipe_tee.forma | pipe, rot, add |
 | House | examples/house.forma | box, shell, loft |
+| Hinge (3 parts) | examples/hinge.forma | box, pipe, cyl(axis=x), cone, cut, clearance |
 
 ## Pitfalls (each one hit while testing)
 

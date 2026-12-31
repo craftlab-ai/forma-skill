@@ -1,0 +1,29 @@
+units("mm")
+# Butt hinge, open flat: two 60 x 26 x 2 leaves and a pin, three named parts.
+# Pin axis along x at y=0, z=0. Knuckles r=4 with a r=2.2 bore, pin r=2.
+# Each leaf has a r=4.6 slot where the other leaf's knuckle sits.
+# Export with --scene, or only the pin is exported.
+_bore = cyl(2.2, 70, axis=x)
+_hole = cyl(2, 10)
+_csk = cone(2, 3.5, 1.5, z0=-0.5)
+
+leaf_a = box(60, 26, 2, at=(0, -13, 0))
+  | add(pipe(4, 2.2, 19.5) | rot(0, 90, 0), at=[(-20.25, 0, 0), (20.25, 0, 0)])
+  | cut(cyl(4.6, 21, axis=x))
+  | cut(_bore)
+  | cut(_hole, at=[(-20, -16, 0), (0, -16, 0), (20, -16, 0)])
+  | cut(_csk, at=[(-20, -16, 0), (0, -16, 0), (20, -16, 0)])
+
+leaf_b = box(60, 26, 2, at=(0, 13, 0))
+  | add(pipe(4, 2.2, 19.5) | rot(0, 90, 0))
+  | cut(cyl(4.6, 21, axis=x), at=[(-20.5, 0, 0), (20.5, 0, 0)])
+  | cut(_bore)
+  | cut(_hole, at=[(-20, 16, 0), (0, 16, 0), (20, 16, 0)])
+  | cut(_csk, at=[(-20, 16, 0), (0, 16, 0), (20, 16, 0)])
+
+pin = cyl(2, 61, axis=x)
+  | add(cyl(3.2, 1.5, axis=x, at=(31.25, 0, 0)))
+
+clearance(leaf_a, leaf_b)
+clearance(pin, leaf_a)
+clearance(pin, leaf_b)

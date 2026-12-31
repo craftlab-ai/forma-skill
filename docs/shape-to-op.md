@@ -10,3 +10,4 @@
 | Screw thread | `thread`, `add` | [bolt](../examples/bolt.forma) |
 | Tubes joined | `pipe`, `rot`, `add` | [pipe tee](../examples/pipe_tee.forma) |
 | Tapered roof | `loft` | [house](../examples/house.forma) |
+| Parts that fit together | named parts, `clearance`, `--scene` | [hinge](../examples/hinge.forma) |
